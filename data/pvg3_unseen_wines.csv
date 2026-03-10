@@ -1,0 +1,9 @@
+wine_name,region,country,variety,description,source_url,source_label
+Robert Mondavi Cabernet Sauvignon 2021,Napa Valley,USA,Cabernet Sauvignon,"dark plums, blackberries, sweet tannins, spice, minerality, earthy finish",https://gismondionwine.com/tasting-notes/202502/,"Gismondi on Wine"
+The Prisoner Unshackled Cabernet 2022,California,USA,Cabernet Blend,"black cherry, ripe fruit, earthy undertone, black olive, slight bitterness",https://gismondionwine.com/tasting-notes/202502/,"Gismondi on Wine"
+Generic Cabernet Sauvignon,Bordeaux/Global,Multiple,Cabernet Sauvignon,"black cherry, black currant, cedar, baking spice, strong tannins",https://winefolly.com/deep-dive/common-types-of-wine/,"Wine Folly"
+Syrah (Rhone/Australia style),Rhone/Australia,Multiple,Syrah,"blueberry, plum, black pepper, tobacco, violet",https://winefolly.com/deep-dive/common-types-of-wine/,"Wine Folly"
+Pinot Noir (Burgundy style),Burgundy,France,Pinot Noir,"cherry, red berries, mushroom, earth, floral",https://napavalleywineacademy.com/blogs/pouring-points/red-wine-chart,"Napa Valley Wine Academy"
+Bordeaux-style Blend,France,France,Blend,"cassis, plum, licorice, chocolate, oak, spice",https://wineintheglass.com/tasting-notes,"Wine In The Glass"
+Old World Red Blend,Europe,Multiple,Blend,"tobacco, herbs, graphite, earth, red fruit",https://wineintheglass.com/tasting-notes,"Wine In The Glass"
+Modern Fruit-forward Red,California,USA,Blend,"blackberry jam, chocolate, vanilla, sweet spice, soft tannins",https://wineintheglass.com/tasting-notes,"Wine In The Glass"

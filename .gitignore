@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+data/wine_reviews.csv
+data/purchases.csv
+
+outputs/
+
+*.pyc
+*.pyo
